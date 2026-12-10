@@ -1,0 +1,32 @@
+<section id="pantalla-registro" class="pantalla oculta">
+        <div class="contenedor-centro registro-layout">
+            <span class="logo-icono" aria-hidden="true"><svg class="logo-libro" viewBox="0 0 80 80"><use href="#simbolo-libro"/></svg ></span>
+            <div class="registro-intro">
+                <h2>Crea tu cuenta de maestro</h2>
+                <p>Después podrás agregar a tus alumnos.</p>
+            </div>
+            <div class="caja-login caja-registro-docente">
+                <label class="etiqueta-campo" for="reg-nombre">Tu nombre</label>
+                <input type="text" id="reg-nombre" class="input-form" placeholder="Ej. María López" autocomplete="name" maxlength="80">
+                <div class="campos-dobles">
+                    <div>
+                        <label class="etiqueta-campo" for="reg-escuela">Escuela</label>
+                        <input type="text" id="reg-escuela" class="input-form" placeholder="Ej. Benito Juárez" maxlength="60">
+                    </div>
+                    <div>
+                        <label class="etiqueta-campo" for="reg-grupo">Grupo</label>
+                        <input type="text" id="reg-grupo" class="input-form" placeholder="Ej. 1°A" maxlength="60">
+                    </div>
+                </div>
+                <label class="etiqueta-campo" for="reg-correo">Correo</label>
+                <input type="email" id="reg-correo" class="input-form" placeholder="tucorreo@ejemplo.com" autocomplete="email" maxlength="254">
+                <label class="etiqueta-campo" for="reg-pass">Contraseña</label>
+                <div class="campo-contrasena-login">
+                    <input type="password" id="reg-pass" class="input-form" placeholder="8 o más, con mayúscula y número" autocomplete="new-password" maxlength="72">
+                    <button type="button" id="reg-pass-toggle" class="boton-ver-contrasena" aria-controls="reg-pass" aria-label="Mostrar contraseña" title="Mostrar contraseña" aria-pressed="false" onclick="alternarVisibilidadContrasenaRegistro()"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                </div>
+                <button class="btn-gigante" type="button" onclick="registrarDocente()">Crear cuenta</button>
+                <button class="btn-texto" type="button" onclick="cambiarPantalla('pantalla-login')">Ya tengo cuenta</button>
+            </div>
+        </div>
+    </section>

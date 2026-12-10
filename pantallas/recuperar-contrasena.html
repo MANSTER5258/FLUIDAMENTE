@@ -1,0 +1,15 @@
+<section id="pantalla-recuperar" class="pantalla oculta">
+        <div class="contenedor-centro registro-layout">
+            <span class="logo-icono" aria-hidden="true"><svg class="logo-libro" viewBox="0 0 80 80"><use href="#simbolo-libro"/></svg ></span>
+            <div class="registro-intro">
+                <h2>¿Olvidaste tu contraseña?</h2>
+                <p>Te enviaremos un enlace para crear una nueva.</p>
+            </div>
+            <div class="caja-login caja-registro-docente">
+                <label class="etiqueta-campo" for="input-recuperar-correo">Correo con el que te registraste</label>
+                <input type="email" id="input-recuperar-correo" class="input-form" placeholder="tucorreo@ejemplo.com" autocomplete="email" maxlength="254">
+                <button class="btn-gigante" type="button" onclick="enviarCorreoRecuperacion()">Enviar enlace</button>
+                <button class="btn-texto" type="button" onclick="cambiarPantalla('pantalla-login')">Volver</button>
+            </div>
+        </div>
+    </section>

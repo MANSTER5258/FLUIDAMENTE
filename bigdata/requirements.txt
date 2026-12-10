@@ -1,0 +1,7 @@
+paho-mqtt==2.2.0
+pandas==3.1.2
+pyarrow==26.0.1
+matplotlib==3.11.2
+jupyter==1.1.1
+# Opcional, solo si usan InfluxDB:
+# influxdb-client

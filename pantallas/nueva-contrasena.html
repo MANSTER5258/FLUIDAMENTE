@@ -1,0 +1,22 @@
+<section id="pantalla-nueva-pass" class="pantalla oculta">
+        <div class="contenedor-centro registro-layout">
+            <span class="logo-icono" aria-hidden="true"><svg class="logo-libro" viewBox="0 0 80 80"><use href="#simbolo-libro"/></svg ></span>
+            <div class="registro-intro">
+                <h2>Nueva contraseña</h2>
+                <p>Escríbela dos veces para confirmar.</p>
+            </div>
+            <div class="caja-login caja-registro-docente">
+                <label class="etiqueta-campo" for="input-nueva-pass-1">Nueva contraseña</label>
+                <div class="campo-contrasena-login">
+                    <input type="password" id="input-nueva-pass-1" class="input-form" placeholder="8 o más, con mayúscula y número" autocomplete="new-password" maxlength="72">
+                    <button type="button" class="boton-ver-contrasena" aria-controls="input-nueva-pass-1" aria-label="Mostrar contraseña" title="Mostrar contraseña" aria-pressed="false" onclick="alternarVisibilidadContrasena('input-nueva-pass-1', this)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                </div>
+                <label class="etiqueta-campo" for="input-nueva-pass-2">Repite la contraseña</label>
+                <div class="campo-contrasena-login">
+                    <input type="password" id="input-nueva-pass-2" class="input-form" placeholder="Igual que la anterior" autocomplete="new-password" maxlength="72">
+                    <button type="button" class="boton-ver-contrasena" aria-controls="input-nueva-pass-2" aria-label="Mostrar contraseña" title="Mostrar contraseña" aria-pressed="false" onclick="alternarVisibilidadContrasena('input-nueva-pass-2', this)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                </div>
+                <button class="btn-gigante" type="button" onclick="guardarNuevaContrasena()">Guardar contraseña</button>
+            </div>
+        </div>
+    </section>
